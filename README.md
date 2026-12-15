@@ -24,3 +24,6 @@ ESP32 / Camera Client -> Nginx (:80) -> FastAPI + InsightFace + Anti-Spoof -> Po
 
 ## License
 MIT
+
+
+> **Note:** On first startup, InsightFace may download model weights (such as `buffalo_l`) over the internet, which can take 1–2 minutes before the first recognition request completes.
